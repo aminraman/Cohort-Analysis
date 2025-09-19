@@ -1,0 +1,37 @@
+🎯 Elevator Pitch (For Interviews or Meetings)
+
+    "I analyzed customer retention for an e-commerce business using cohort analysis. I started with exploratory data analysis to understand customer behavior, product trends, and sales performance. Then, I grouped customers by the month of their first purchase and tracked how many returned in the following months.
+
+    Using Python, I created a retention matrix and visualized it as a heatmap to identify churn patterns. This helped uncover when customers typically stop buying and allowed me to suggest targeted strategies to improve retention, such as first-month engagement or win-back campaigns."
+
+📊 Detailed Walkthrough (For Portfolios or In-Depth Interviews)
+
+    🛠️ Project: Cohort Analysis of Customer Retention in E-commerce
+
+    Objective:
+    To evaluate how well the business retains customers over time and identify when churn happens, enabling the company to take action to improve customer lifetime value.
+
+    Tools & Technologies:
+
+        Python (Pandas, Matplotlib, Seaborn)
+
+        Jupyter Notebook
+
+        CSV dataset with customer transaction data
+
+    Key Steps:
+
+        EDA: Explored trends in orders, top-selling products, sales by country, and identified data quality issues like missing CustomerIDs and returns.
+
+        Data Cleaning: Removed rows with missing IDs, converted dates, and handled returns (Invoices starting with 'C').
+
+        Cohort Creation: Grouped customers by their first purchase month and tracked purchases in subsequent months.
+
+        Retention Calculation: Created a retention matrix showing what percentage of each customer cohort returned each month.
+
+        Visualization: Plotted a heatmap of retention over time to spot when churn occurred most often.
+
+        Insights & Action: Identified that retention sharply dropped after the first month, suggesting improvements in onboarding and early engagement strategies.
+
+    Impact:
+    The analysis helped visualize and quantify retention trends, allowing stakeholders to prioritize retention campaigns and onboarding improvements with data to back them.
